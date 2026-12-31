@@ -1,7 +1,7 @@
 # delta-v-diag v0.4.0
 
 **在线阅读**：[GitHub](https://github.com/johboby/delta-v-diag-mvp) ｜ [Gitee](https://gitee.com/deepcy/delta-v-diag-mvp) ｜ [GitCode](https://gitcode.com/a313136031/delta-v-diag-mvp)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/delta-v-diag-mvp/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 
 GP-UCB 轨迹的 ΔV(t) 符号预警诊断工具。回答一个问题：**这条轨迹上的 gain 符号，
