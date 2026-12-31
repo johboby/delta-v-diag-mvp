@@ -1,0 +1,190 @@
+{
+ "schema": "delta-v-diag/calibration@1",
+ "source": "bo_lab_v7/results/pi38.json · e90.primary · n_seed=48 · 672 配对",
+ "theory": "C153 / C154 / C155",
+ "T": 8,
+ "sep_spearman": 0.8095238095238096,
+ "sep_perm_p": 0.02177579365079365,
+ "grids": {
+  "joint/lowrank/200": {
+   "grid": "joint/lowrank/200",
+   "gain_mode": "joint",
+   "field_type": "lowdim_kernel",
+   "np_scale": 200,
+   "auc_T8": 0.4963853276353276,
+   "ci": [
+    0.450059650997151,
+    0.5419713764245014
+   ],
+   "acc": 0.5208333333333334,
+   "sep": -0.18665514963062754,
+   "n_pairs": 672
+  },
+  "split/lowrank/200": {
+   "grid": "split/lowrank/200",
+   "gain_mode": "split",
+   "field_type": "lowdim_kernel",
+   "np_scale": 200,
+   "auc_T8": 0.5340124876766349,
+   "ci": [
+    0.4846680340408172,
+    0.5863159654152549
+   ],
+   "acc": 0.5357142857142857,
+   "sep": -0.030399363165658756,
+   "n_pairs": 672
+  },
+  "joint/fourier/200": {
+   "grid": "joint/fourier/200",
+   "gain_mode": "joint",
+   "field_type": "world_diff",
+   "np_scale": 200,
+   "auc_T8": 0.5294472005669738,
+   "ci": [
+    0.4838760187810064,
+    0.5746742115520906
+   ],
+   "acc": 0.5282738095238095,
+   "sep": 0.1342775966882516,
+   "n_pairs": 672
+  },
+  "split/fourier/200": {
+   "grid": "split/fourier/200",
+   "gain_mode": "split",
+   "field_type": "world_diff",
+   "np_scale": 200,
+   "auc_T8": 0.66981201171875,
+   "ci": [
+    0.6193322753906251,
+    0.7124761962890626
+   ],
+   "acc": 0.6160714285714286,
+   "sep": 0.3883934877127122,
+   "n_pairs": 672
+  },
+  "joint/lowrank/600": {
+   "grid": "joint/lowrank/600",
+   "gain_mode": "joint",
+   "field_type": "lowdim_kernel",
+   "np_scale": 600,
+   "auc_T8": 0.504759288145207,
+   "ci": [
+    0.46337009890811115,
+    0.548276419809983
+   ],
+   "acc": 0.5089285714285714,
+   "sep": -0.05907004730384826,
+   "n_pairs": 672
+  },
+  "split/lowrank/600": {
+   "grid": "split/lowrank/600",
+   "gain_mode": "split",
+   "field_type": "lowdim_kernel",
+   "np_scale": 600,
+   "auc_T8": 0.5712596096984033,
+   "ci": [
+    0.5237552881772278,
+    0.6183221125415094
+   ],
+   "acc": 0.5461309523809523,
+   "sep": 0.047064870041117354,
+   "n_pairs": 672
+  },
+  "joint/fourier/600": {
+   "grid": "joint/fourier/600",
+   "gain_mode": "joint",
+   "field_type": "world_diff",
+   "np_scale": 600,
+   "auc_T8": 0.5060960482013114,
+   "ci": [
+    0.46207558036505403,
+    0.5504638490164806
+   ],
+   "acc": 0.5044642857142857,
+   "sep": 0.05294407283601398,
+   "n_pairs": 672
+  },
+  "split/fourier/600": {
+   "grid": "split/fourier/600",
+   "gain_mode": "split",
+   "field_type": "world_diff",
+   "np_scale": 600,
+   "auc_T8": 0.6736621689978473,
+   "ci": [
+    0.6289946710270918,
+    0.7154375522015833
+   ],
+   "acc": 0.6145833333333334,
+   "sep": 0.44268231567775923,
+   "n_pairs": 672
+  }
+ },
+ "usage": "仅作预期判别力的只读参考；不与 n_seed=6 演示批次数值横比",
+ "convergence": {
+  "design": "同一 RNG 流内按 seed<k 取嵌套子集，8 格平均绝对偏差",
+  "by_k": [
+   {
+    "k": 3,
+    "n": 42,
+    "mean_err": 0.07395864314003167,
+    "max_err": 0.2207952046310574,
+    "median_err": 0.06108736067213494
+   },
+   {
+    "k": 6,
+    "n": 84,
+    "mean_err": 0.052563701175010455,
+    "max_err": 0.11923276675423133,
+    "median_err": 0.04276165478373589
+   },
+   {
+    "k": 12,
+    "n": 168,
+    "mean_err": 0.04422206912971889,
+    "max_err": 0.12694511845154544,
+    "median_err": 0.03999681109735104
+   },
+   {
+    "k": 24,
+    "n": 336,
+    "mean_err": 0.013676808391511697,
+    "max_err": 0.02215970810270207,
+    "median_err": 0.016196175579215488
+   },
+   {
+    "k": 48,
+    "n": 672,
+    "mean_err": 0.0,
+    "max_err": 0.0,
+    "median_err": 0.0
+   }
+  ],
+  "exact_repro_max_err": 0.0,
+  "monotone": true,
+  "loglog_slope": -3.4291158512369004,
+  "note": "k=48 精确复现主检验，斜率受该端点影响，不是一般统计收敛律"
+ },
+ "abstain": {
+  "enabled": false,
+  "main_test": {
+   "low_acc": 0.5278810408921933,
+   "high_acc": 0.5562790697674419,
+   "diff": 0.02839802887524856,
+   "perm_p": 0.09745127436281859
+  },
+  "decision": "主判据 p>=0.05，按预注册规则不设弃权阈值",
+  "exploratory": {
+   "note": "探索性事后分层；不改变 E2 主判据「不设弃权阈值」的决定",
+   "n_sig_holm": 2,
+   "n_positive": 4,
+   "verdict": "存在 Holm 显著格，仍按主判据不启用（记录为探索性线索）"
+  }
+ },
+ "nesting": {
+  "nested": false,
+  "note": "export_batch.py 的 n_seed=6 与主检验 n_seed=48 使用不同 RNG 消费顺序，不构成嵌套子样本；84 个共同键中仅 12 个 ΔV 序列逐位一致、21 个标签不同。两套数值不可横比。",
+  "common_keys": 84,
+  "identical_sequences": 12,
+  "different_labels": 21
+ }
+}
