@@ -3,6 +3,8 @@
 **在线阅读**：[GitHub](https://github.com/johboby/delta-v-diag-mvp) ｜ [Gitee](https://gitee.com/deepcy/delta-v-diag-mvp) ｜ [GitCode](https://gitcode.com/a313136031/delta-v-diag-mvp)
 **详细文档**：[docs/index.md](docs/index.md)
 
+![GitHub](https://img.shields.io/badge/GitHub-johboby-181717?logo=github) ![Gitee](https://img.shields.io/badge/Gitee-deepcy-C71D23?logo=gitee) ![GitCode](https://img.shields.io/badge/GitCode-a313136031-0096FF) ![License](https://img.shields.io/badge/License-MIT-green)
+
 
 GP-UCB 轨迹的 ΔV(t) 符号预警诊断工具。回答一个问题：**这条轨迹上的 gain 符号，
 能否被 ΔV(t) 预警？** 输出适用条件判定、逐 t 判别力或零参数规则、sep 失效归因，
