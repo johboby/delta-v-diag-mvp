@@ -1,5 +1,9 @@
 # delta-v-diag v0.4.0
 
+**在线阅读**：[GitHub](https://github.com/johboby/delta-v-diag-mvp) ｜ [Gitee](https://gitee.com/deepcy/delta-v-diag-mvp) ｜ [GitCode](https://gitcode.com/a313136031/delta-v-diag-mvp)
+**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/delta-v-diag-mvp/wiki)
+
+
 GP-UCB 轨迹的 ΔV(t) 符号预警诊断工具。回答一个问题：**这条轨迹上的 gain 符号，
 能否被 ΔV(t) 预警？** 输出适用条件判定、逐 t 判别力或零参数规则、sep 失效归因，
 以及校准值的可信度。
@@ -115,3 +119,17 @@ AUC 与零参数一致率在**固定 t 上跨轨迹**计算。
   `sep_association` 始终是 8 格全库量。
 - sep 是统计关联与分解一致，不是从 GP 后验导出的解析定理。
 - 单翻转、二阶交互的普适性不得外推到真实任务。
+
+## 相关项目
+
+- [hybrid-ai-v05](https://github.com/johboby/hybrid-ai-v05) — 混合AI前沿架构落地方案研究与参考实现
+- [reproducibility-checklist](https://github.com/johboby/reproducibility-checklist) — 环境/数据/代码/口径/运行方式逐项核查
+- [a-rsi-deliverables](https://github.com/johboby/a-rsi-deliverables) — 审计式研究交付归档与 AuditStudio MVP
+
+## 联系与交流
+
+- **公众号**：揽月界（企业介绍与产品动态）
+- **邮箱**：samhoclub@163.com
+- **微信**：cy321one
+- **博客**：https://johboby.github.io/lanyuejie-blog/
+- **问题反馈**：提交 [Issues](https://github.com/johboby/delta-v-diag-mvp/issues)，或通过邮箱/微信联系
